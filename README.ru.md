@@ -191,6 +191,8 @@ yarn add @prosazhin/pbstyles
 Сообщения об ошибках и идеи приветствуются в [issues](https://github.com/prosazhin/pbstyles/issues). Токены правятся в
 [`tokens/`](./tokens), стили пересобираются командой `npm run build` — `styles/` вручную не редактируется.
 
+Порядок работы с pull requests и команды для проверок описаны в [CONTRIBUTING.md](https://github.com/prosazhin/pbstyles/blob/main/CONTRIBUTING.md).
+
 ## Автор
 
 **Евгений Сажин**, фронтенд-разработчик и дизайнер — [prosazhin.dev](https://prosazhin.dev?lang=ru) ·

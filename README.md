@@ -189,6 +189,8 @@ with [Mixin Dictionary](https://github.com/prosazhin/mixin-dictionary), the Tail
 Bug reports and ideas are welcome in [issues](https://github.com/prosazhin/pbstyles/issues). Edit the tokens in
 [`tokens/`](./tokens) and regenerate the styles with `npm run build` — never edit `styles/` by hand.
 
+For pull requests and local checks, see [CONTRIBUTING.md](https://github.com/prosazhin/pbstyles/blob/main/CONTRIBUTING.md).
+
 ## Author
 
 **Evgenii Sazhin**, frontend developer & designer — [prosazhin.dev](https://prosazhin.dev?lang=en) ·
