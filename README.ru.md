@@ -13,6 +13,7 @@
 
 🌐 [Сайт](https://prosazhin.dev/design-system?lang=ru) ·
 📖 [Документация](https://prosazhin.dev/docs/pbstyles?lang=ru) ·
+📚 [Tokenbook](https://prosazhin.github.io/pbstyles/) ·
 🎨 [Figma community](https://www.figma.com/community/file/1213609862805339771/pbstyles) ·
 🖼 [Behance](https://www.behance.net/gallery/162935391/pbstyles) ·
 📝 [Релизы](https://github.com/prosazhin/pbstyles/releases)
@@ -192,6 +193,27 @@ yarn add @prosazhin/pbstyles
 [`tokens/`](./tokens), стили пересобираются командой `npm run build` — `styles/` вручную не редактируется.
 
 Порядок работы с pull requests и команды для проверок описаны в [CONTRIBUTING.md](https://github.com/prosazhin/pbstyles/blob/main/CONTRIBUTING.md).
+
+### Каталог токенов
+
+[Откройте каталог pbstyles](https://prosazhin.github.io/pbstyles/tokens/), чтобы сравнить значения токенов в светлой и тёмной темах.
+
+После `npm ci` запустите [Tokenbook](https://github.com/prosazhin/tokenbook) из корня репозитория.
+Изменения из локального редактора сохраняются в `tokens/`. Чтобы обновить стили, выполните `npm run build`.
+
+Редактор обновляет файлы контекста в `tokenbook-context/` при сохранении. Чтобы обновить статический каталог, соберите его заново.
+
+- `npm run tokenbook` — запустить каталог и редактор по адресу http://127.0.0.1:3000/tokens/.
+- `npm run tokenbook:check` — проверить типы, значения и ссылки в обеих темах.
+- `npm run tokenbook:audit` — проверить контраст и шкалы. При нарушении требований WCAG команда вернёт код 1.
+- `npm run tokenbook:build` — собрать статический каталог в `tokenbook-static/`.
+
+Проверка предупреждает о строках без `$type` и наследуемых полях типографики.
+Причины описаны в разделе [Дизайн-токены](#дизайн-токены).
+
+В pull request GitHub Actions проверяет токены и собирает каталог. При пуше в `main` каталог
+публикуется на GitHub Pages. Новая версия пакета выходит в npm только после успешной публикации
+каталога. Перед первым релизом выберите **Settings → Pages → Source → GitHub Actions**.
 
 ## Автор
 

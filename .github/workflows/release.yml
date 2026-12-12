@@ -18,6 +18,14 @@ env:
   PACKAGE_NAME: '@prosazhin/pbstyles'
 
 jobs:
+  tokenbook:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/tokenbook.yml
+
   gate:
     name: Check version
     # workflow_dispatch можно запустить с любой ветки — публикуем только с main.
@@ -65,7 +73,7 @@ jobs:
 
   release:
     name: Build and publish
-    needs: [gate]
+    needs: [gate, tokenbook]
     if: needs.gate.outputs.publish == 'true'
     runs-on: ubuntu-latest
     steps:

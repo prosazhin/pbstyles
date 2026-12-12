@@ -12,6 +12,7 @@ containers and columns, breakpoints, borders, rounding, opacity and shadows — 
 
 🌐 [Website](https://prosazhin.dev/design-system?lang=en) ·
 📖 [Documentation](https://prosazhin.dev/docs/pbstyles?lang=en) ·
+📚 [Tokenbook](https://prosazhin.github.io/pbstyles/en/) ·
 🎨 [Figma community](https://www.figma.com/community/file/1213609862805339771/pbstyles) ·
 🖼 [Behance](https://www.behance.net/gallery/162935391/pbstyles) ·
 📝 [Releases](https://github.com/prosazhin/pbstyles/releases)
@@ -190,6 +191,27 @@ Bug reports and ideas are welcome in [issues](https://github.com/prosazhin/pbsty
 [`tokens/`](./tokens) and regenerate the styles with `npm run build` — never edit `styles/` by hand.
 
 For pull requests and local checks, see [CONTRIBUTING.md](https://github.com/prosazhin/pbstyles/blob/main/CONTRIBUTING.md).
+
+### Token catalog
+
+[Browse the pbstyles tokens](https://prosazhin.github.io/pbstyles/en/tokens/) and compare light and dark themes.
+
+After `npm ci`, run [Tokenbook](https://github.com/prosazhin/tokenbook) from the repository root.
+The local editor saves token changes to `tokens/`. Run `npm run build` to regenerate the styles.
+
+The editor updates context files in `tokenbook-context/` on save. Rebuild the static catalog to include the changes.
+
+- `npm run tokenbook` — serve the catalog and editor at http://127.0.0.1:3000/tokens/.
+- `npm run tokenbook:check` — validate types, values and references in both themes.
+- `npm run tokenbook:audit` — check contrast and scales. WCAG failures return exit code 1.
+- `npm run tokenbook:build` — build the static catalog in `tokenbook-static/`.
+
+The check warns about strings without `$type` and inherited typography fields.
+See [Design tokens](#design-tokens) for details.
+
+GitHub Actions checks the tokens and builds the catalog on pull requests. A push to `main`
+deploys the catalog to GitHub Pages. New package versions are published to npm only after
+the deployment succeeds. Before the first release, select **Settings → Pages → Source → GitHub Actions**.
 
 ## Author
 

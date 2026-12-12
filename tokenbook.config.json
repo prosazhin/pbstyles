@@ -1,0 +1,62 @@
+{
+  "title": "pbstyles",
+  "basePath": "/pbstyles",
+  "locale": "ru",
+  "locales": ["ru", "en"],
+  "source": ["tokens/*.json"],
+  "context": { "dir": "tokenbook-context" },
+  "themes": { "light": ["tokens/themes/light.json"], "dark": ["tokens/themes/dark.json"] },
+  "designMd": { "primary": "color.primary.300" },
+  "themeSurface": { "light": "color.basic.0", "dark": "color.basic.0" },
+  "contrast": [
+    { "text": "color.text.primary", "background": "color.basic.0" },
+    { "text": "color.text.secondary", "background": "color.basic.0" },
+    { "text": "color.text.primary", "background": "color.basic.50" },
+    { "text": "color.text.secondary", "background": "color.basic.50" },
+    { "text": "color.text.contrast", "background": "color.primary.300" },
+    { "text": "color.text.contrast", "background": "color.success.300" },
+    { "text": "color.text.contrast", "background": "color.danger.300" },
+    { "text": "color.text.contrast", "background": "color.warning.300" }
+  ],
+  "code": [
+    { "label": "SCSS", "template": "@include {name}", "tokens": ["font"], "types": ["typography"] },
+    { "label": "SCSS", "template": "${path}" },
+    { "label": "LESS", "template": ".{name}()", "tokens": ["font"], "types": ["typography"] },
+    { "label": "LESS", "template": "@{path}" },
+    {
+      "label": "Tailwind",
+      "template": "text-{name}",
+      "tokens": ["color.text", "font"],
+      "types": ["color", "typography"]
+    },
+    { "label": "Tailwind", "template": "border-{name}", "tokens": ["color.outline"] },
+    { "label": "Tailwind", "template": "bg-{name}", "tokens": ["color"] },
+    { "label": "Tailwind", "template": "rounded-{name}", "tokens": ["rounded"] },
+    { "label": "Tailwind", "template": "shadow-{name}", "tokens": ["shadow"] }
+  ],
+  "sections": [
+    { "id": "colors", "tokens": ["color"] },
+    { "id": "typography", "tokens": ["font"] },
+    { "id": "sizes", "tokens": ["size"] },
+    { "id": "radius", "tokens": ["rounded"] },
+    { "id": "strokes", "tokens": ["stroke"] },
+    { "id": "shadows", "tokens": ["shadow"] },
+    { "id": "opacity", "tokens": ["opacity"] },
+    { "id": "breakpoints", "tokens": ["screen"] },
+    { "id": "containers", "tokens": ["container"] },
+    { "id": "columns", "tokens": ["column"] },
+    { "id": "animation", "tokens": ["animation", "keyframes"] }
+  ],
+  "links": [
+    { "title": "Design System", "url": "https://prosazhin.dev/design-system" },
+    { "title": "Docs", "url": "https://prosazhin.dev/docs/pbstyles" },
+    {
+      "title": "Figma",
+      "url": "https://www.figma.com/community/file/1213609862805339771/pbstyles"
+    },
+    { "title": "Behance", "url": "https://www.behance.net/gallery/162935391/pbstyles" },
+    { "title": "GitHub", "url": "https://github.com/prosazhin/pbstyles" },
+    { "title": "npm", "url": "https://www.npmjs.com/package/@prosazhin/pbstyles" }
+  ],
+  "css": ["@fontsource/inter/400.css", "@fontsource/inter/600.css", "@fontsource/inter/700.css"]
+}

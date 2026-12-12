@@ -1,6 +1,6 @@
 {
   "name": "@prosazhin/pbstyles",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Basic styles for quick prototyping",
   "license": "MIT",
   "author": "Evgenii Sazhin <prosazhin@gmail.com> (https://prosazhin.dev)",
@@ -23,7 +23,7 @@
     "design-tool",
     "dtcg"
   ],
-  "homepage": "https://github.com/prosazhin/pbstyles",
+  "homepage": "https://prosazhin.github.io/pbstyles/",
   "repository": {
     "type": "git",
     "url": "https://github.com/prosazhin/pbstyles.git"
@@ -42,7 +42,11 @@
     "build:tailwind-dictionary": "tailwind-dictionary -c './config-tailwind-dictionary.json'",
     "lint": "eslint",
     "format": "prettier --write styles",
-    "prepare": "npx simple-git-hooks"
+    "prepare": "npx simple-git-hooks",
+    "tokenbook": "tokenbook dev --base-path /",
+    "tokenbook:check": "tokenbook check",
+    "tokenbook:audit": "tokenbook audit",
+    "tokenbook:build": "tokenbook build"
   },
   "simple-git-hooks": {
     "pre-commit": "npx --no-install lint-staged --concurrent false",
@@ -74,12 +78,17 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.3",
     "@commitlint/config-conventional": "^21.2.3",
+    "@fontsource/inter": "^5.3.2",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.8",
     "lint-staged": "^17.6.0",
     "mixin-dictionary": "^1.7.2",
+    "next": "^16.5.1",
     "prettier": "^3.9.9",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "simple-git-hooks": "^2.14.0",
-    "tailwind-dictionary": "^2.6.2"
+    "tailwind-dictionary": "^2.6.2",
+    "tokenbook": "^0.2.1"
   }
 }

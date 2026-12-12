@@ -109,3 +109,8 @@ dist
 build
 src/variables/
 variables/
+
+# Tokenbook
+/.tokenbook/
+/tokenbook-context/
+/tokenbook-static/
